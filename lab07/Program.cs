@@ -128,19 +128,19 @@
             Console.WriteLine(o3.GetHashCode());
 
             #endregion
-
+            #region
             Point p1 = new Point { X = 3, Y = 5 };
             Point p2 = new Point { X = 8, Y = 8 };
             Point p3 = new Point { X = 3, Y = 5 };
             Point p4 = p1;
 
-            Console.WriteLine(p1.GetHashCode());
-            Console.WriteLine(p2.GetHashCode());
-            Console.WriteLine(p3.GetHashCode());
-            Console.WriteLine(p4.GetHashCode());
+            Console.WriteLine(object.ReferenceEquals(p1, p3));
+            Console.WriteLine(p1 == p3);                   
+            Console.WriteLine(p1.Equals(p3));               
+            Console.WriteLine(p1.Equals(p2));
 
 
-
+            #endregion
         }
 
     }
